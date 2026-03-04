@@ -1,0 +1,12 @@
+URGENT: Client Meeting Request
+
+From: John Smith (john@example.com)
+Date: 2026-01-07
+
+Hi,
+
+I need to schedule a meeting next week to discuss the project proposal. 
+Please send me your availability and the invoice for the last milestone.
+
+Thanks,
+John
